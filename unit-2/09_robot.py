@@ -61,9 +61,9 @@ print(r2.status())
 #     def display(self):
 #         print(f"Name: {self.name}, SRN: {self.srn}") 
 
-# std1=student("john","R25EV007")
-# std2=student("lingraj","R25EV060")
-# std3=student("vasanth","R25EV040")
+# std1=student("rohitha","R25EV020")
+# std2=student("disha","R25EV011")
+# std3=student("mithra","R25EV022")
 
 # std1.display()
 # std2.display()
@@ -127,4 +127,3 @@ print(r2.status())
 # print("Beta log:",b.log)
      
 
-robot.py
